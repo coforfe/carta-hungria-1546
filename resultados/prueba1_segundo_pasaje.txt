@@ -1,0 +1,5 @@
+signos 80; con valor 75; letras del margen 76
+tabla v1: ?ienqourrael?leentendrelanxieteenlaquelleles?onsseruiteurssouuenti??seretreuuent
+margen:   bienpourraellecongnoistrelanxieteenlaquellebonsseruiteurssouuentseretrouuent
+acuerdo 0.812 (exigido 0,80); máximo de 1.000 barajadas 0.450; media 0.320
+SE CUMPLE

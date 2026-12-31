@@ -1,0 +1,7 @@
+# MSS/7909/178, imagen 5 del visor, hoja izquierda. Segundo pasaje, copiado el 31-12-2026 con la tabla v1 ya cerrada (commit 6577588). No se corrige.
+# No es una copia ciega: quien copia conocía la tabla y tenía el margen a la vista. Signos nuevos: T T derecha; 8" ocho con dos rasgos encima; +9 cruz con gancho arriba; 8~ palito largo con lazo arriba y abajo.
+# El quinto signo de 5.01 es un 8 con palito abajo (como la q de 5.02), no el 8 con raya a la izquierda (p) del primer pasaje: visto a 9 aumentos.
+5.01 T // .. 8 8, = +2 8^ 8^ : .. o- 8" o- ^ .. 8
+5.02 # ^ 8 |- 8^ .. o- T' 8 x // .. # ^ .. 8 o- : 8, +2 .. o- o- ^
+5.03 o- .. + T = 8 + + ^ 8^ +2 // # .. +2 8^ + + 8- +2 +2 ^ 8 #
+5.04 // +9 8~ + .. 8^ ^ # 8^ .. +2 +2 ^ 8 #
