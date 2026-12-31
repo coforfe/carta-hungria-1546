@@ -1,0 +1,8 @@
+# MSS/7909/178, imagen 4 del visor. Primer pasaje, copiado el 31-12-2026 con el descifrado del margen a la vista. No se corrige.
+# Nombres de los signos: 8 = ocho solo; 8^ palito arriba; 8, palito abajo; -8 raya a la izquierda; 8- raya arriba a la derecha; o- círculo con raya; op círculo y p enlazados;
+# = dos rayas; # dos palos y raya(s); +2 cruz de dos travesaños; + cruz; T' T invertida; |- T tumbada; II T invertida doble; .. y : dos puntos (echados, de pie);
+# // dos trazos inclinados; ^ ángulo; Y; x; p; g flecha con lazo; r1 escuadra; o: círculo con dos puntos encima.
+4.01 -8 = +2 8^ 8 8-
+4.02 8 o- .. + Y T' // 8^ ^ -8 : 8^ # // 8^ + T' 8 + 8, +2 .. o- 8,
+4.03 +2 ^ : |- +2? T' 8 # : g .. +2 x T' |- +2 ^ p II // r1 o:
+4.04 + .. op ^ 8 #
