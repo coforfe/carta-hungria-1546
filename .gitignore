@@ -1,6 +1,7 @@
 CLAUDE.md
 borradores/
-datos/
+datos/*
+!datos/PROCEDENCIA.md
+__pycache__/
 .DS_Store
 ._*
-__pycache__/
